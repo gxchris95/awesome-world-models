@@ -336,6 +336,7 @@ How models incorporate spatial understanding.
 
 - **Towards Video World Models** — In-depth blog on the trajectory from video generation to world simulation. [[Blog](https://www.xunhuang.me/blogs/world_model.html)]
 - **Jim Fan's World Model Thread** — Influential X/Twitter thread defining world models in the context of modern AI. [[Link](https://x.com/DrJimFan/status/1709947595525951787)]
+- **AI Dataset Atlas: Four Starting Points for World Models and Robotics** (worksheet v2026-12-12) — Task-first guide comparing robot demonstrations, egocentric video and navigation simulation; includes a blank version, split and terms record. [[Guide](https://worldmodelsatlas.site/ai-dataset-atlas)]
 
 ---
 
