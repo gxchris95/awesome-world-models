@@ -104,6 +104,7 @@ Large-scale, general-purpose world models that serve as platforms for multiple d
 - **LingBot-World** (Robbyant, Jan 2026) — **Sub-1s latency, 10-min stable generation**; 28B open-source model, internet video + Unreal Engine data. [[Paper](https://arxiv.org/abs/2601.20540)] [[Website](https://technology.robbyant.com/lingbot-world)] [[Code](https://github.com/Robbyant/lingbot-world)]
 - **Lucy 2.0** (Decart, Jan 2026) — **Sub-100ms real-time world transformation**; 30 fps 1080p live video editing via mega-kernel optimized diffusion with smart history augmentation against drift. [[Blog](https://decart.ai/publications/lucy-2-introducing-sota-video-generation-in-realtime)] [[Website](https://lucy.decart.ai/)]
 - **Happy Oyster** ![New](https://img.shields.io/badge/-New-brightgreen) (Alibaba, Apr 2026) — **Directing + wandering modes**; natively multimodal world model with joint audio-video, mid-generation steering via text/voice/image, first-person WASD exploration. [[Website](https://happyoyster.lol)]
+- **ZWM** (Stanford, Apr 2026) — **Zero-shot video prediction**. Interventions on visual patches reveal depth, motion and object boundaries. [[Paper](https://arxiv.org/abs/2604.10333)] [[Code](https://github.com/awwkl/ZWM)]
 - **Odyssey-2 Max** ![New](https://img.shields.io/badge/-New-brightgreen) (Odyssey, May 2026) — **SOTA physics via next-state prediction** at scale; highest physics score among evaluated real-time world models while streaming interactively. [[Blog](https://odyssey.ml/introducing-odyssey-2-max)]
 
 ---
