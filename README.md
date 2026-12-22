@@ -105,6 +105,7 @@ Large-scale, general-purpose world models that serve as platforms for multiple d
 - **Lucy 2.0** (Decart, Jan 2026) — **Sub-100ms real-time world transformation**; 30 fps 1080p live video editing via mega-kernel optimized diffusion with smart history augmentation against drift. [[Blog](https://decart.ai/publications/lucy-2-introducing-sota-video-generation-in-realtime)] [[Website](https://lucy.decart.ai/)]
 - **Happy Oyster** ![New](https://img.shields.io/badge/-New-brightgreen) (Alibaba, Apr 2026) — **Directing + wandering modes**; natively multimodal world model with joint audio-video, mid-generation steering via text/voice/image, first-person WASD exploration. [[Website](https://happyoyster.lol)]
 - **Odyssey-2 Max** ![New](https://img.shields.io/badge/-New-brightgreen) (Odyssey, May 2026) — **SOTA physics via next-state prediction** at scale; highest physics score among evaluated real-time world models while streaming interactively. [[Blog](https://odyssey.ml/introducing-odyssey-2-max)]
+- **Ψ-0.6** (Stanford, Oct 2026) — **Adaptive streams of thought**. A shared vocabulary lets a model reason with text, geometry and imagined views. [[Paper](https://arxiv.org/abs/2610.32177)] [[Website](https://neuroailab.github.io/psi-website/blog/psi-0-6.html)] [[GitHub](https://github.com/neuroailab/psi-0.6)]
 
 ---
 
